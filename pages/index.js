@@ -337,7 +337,7 @@ export default function TeamFlow() {
                   <BarChart3 className="text-white" size={24} />
                 </div>
                 <div>
-                  <h1 className="h5 mb-0 fw-bold">TeamFlow</h1>
+                  <h1 className="h5 mb-0 fw-bold"> CodeEthnics TeamFlow</h1>
                   <p className="mb-0 small text-secondary">Admin Dashboard</p>
                 </div>
               </div>
