@@ -146,7 +146,7 @@ export default function TeamFlow() {
               <div className="d-inline-flex align-items-center justify-content-center bg-primary rounded-4 mb-3" style={{width: '64px', height: '64px'}}>
                 <BarChart3 className="text-white" size={32} />
               </div>
-              <h1 className="display-5 fw-bold mb-2">TeamFlow</h1>
+              <h1 className="display-5 fw-bold mb-2">CodeEthnicsTeamFlow</h1>
               <p className="text-secondary">Internal Team Dashboard</p>
             </div>
 
